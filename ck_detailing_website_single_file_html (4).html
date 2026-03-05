@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b0f14" />
+
+  <title>CK Detailing | Mobile Auto Detailing in Quinte West</title>
+  <meta name="description" content="CK Detailing offers premium mobile auto detailing in Quinte West and surrounding areas. Interiors, exteriors, full details, and add-ons. We come to you—client provides water + power." />
+  <meta name="robots" content="index,follow" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="CK Detailing | Mobile Auto Detailing" />
+  <meta property="og:description" content="Premium mobile detailing in Quinte West. We come to you—client provides water + power." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://example.com" />
+
+  <style>
+    :root{
+      --bg:#0b0f14;
+      --card:#111826;
+      --text:#e7eefc;
+      --muted:#a8b3c7;
+      --line:rgba(255,255,255,.10);
+      --accent:#e11d2e; /* red */
+      --accent2:#ffffff;
+      --shadow: 0 20px 60px rgba(0,0,0,.45);
+      --radius: 18px;
+      --max: 1100px;
+      --pad: 20px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--text);
+      background:
+        radial-gradient(1000px 500px at 10% 0%, rgba(225,29,46,.22), transparent 60%),
+        radial-gradient(900px 500px at 90% 10%, rgba(255,255,255,.08), transparent 55%),
+        var(--bg);
+      line-height:1.5;
+    }
+
+    a{color:inherit; text-decoration:none}
+    a:hover{opacity:.95}
+
+    .wrap{max-width:var(--max); margin:0 auto; padding:0 var(--pad)}
+
+    /* Header */
+    header{
+      position:sticky;
+      top:0;
+      z-index:50;
+      backdrop-filter:saturate(1.3) blur(10px);
+      background: rgba(11,15,20,.70);
+      border-bottom:1px solid var(--line);
+    }
+
+    .nav{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      padding:14px 0;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      font-weight:800;
+      letter-spacing:.3px;
+    }
+
+    .logo{
+      width:40px;
+      height:40px;
+      border-radius:12px;
+      background:
+        linear-gradient(135deg, rgba(225,29,46,.95), rgba(255,255,255,.12));
+      display:grid;
+      place-items:center;
+      box-shadow: 0 10px 30px rgba(225,29,46,.18);
+      border:1px solid rgba(255,255,255,.14);
+    }
+
+    .logo span{
+      font-weight:900;
+      letter-spacing:.5px;
+    }
+
+    .links{
+      display:flex;
+      align-items:center;
+      gap:18px;
+    }
+
+    .links a{
+      color:var(--muted);
+      font-weight:600;
+      font-size:14px;
+      padding:8px 10px;
+      border-radius:12px;
+    }
+
+    .links a:hover{color:var(--text); background:rgba(255,255,255,.06)}
+
+    .ctaRow{display:flex; gap:10px; align-items:center}
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      padding:10px 14px;
+      border-radius:14px;
+      font-weight:800;
+      font-size:14px;
+      border:1px solid rgba(255,255,255,.16);
+      background:rgba(255,255,255,.06);
+      color:var(--text);
+      cursor:pointer;
+      transition:transform .12s ease, background .12s ease, border-color .12s ease;
+      user-select:none;
+      white-space:nowrap;
+    }
+
+    .btn:hover{transform:translateY(-1px); background:rgba(255,255,255,.10)}
+
+    .btn.primary{
+      background: linear-gradient(135deg, rgba(225,29,46,1), rgba(225,29,46,.65));
+      border-color: rgba(225,29,46,.55);
+      box-shadow: 0 18px 45px rgba(225,29,46,.20);
+    }
+
+    .btn.primary:hover{background: linear-gradient(135deg, rgba(225,29,46,1), rgba(225,29,46,.80));}
+
+    .btn.ghost{background:transparent}
+
+    /* Hero */
+    .hero{
+      padding: 54px 0 30px;
+    }
+
+    .heroGrid{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:24px;
+      align-items:stretch;
+    }
+
+    .heroCard{
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border:1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+      overflow:hidden;
+      position:relative;
+    }
+
+    .kicker{
+      display:inline-flex;
+      gap:10px;
+      align-items:center;
+      padding:7px 10px;
+      border-radius:999px;
+      background: rgba(225,29,46,.16);
+      border:1px solid rgba(225,29,46,.32);
+      color:#ffd7db;
+      font-weight:800;
+      font-size:12px;
+      letter-spacing:.3px;
+    }
+
+    h1{
+      margin:14px 0 10px;
+      font-size: clamp(32px, 4.2vw, 52px);
+      line-height: 1.06;
+      letter-spacing: -0.6px;
+    }
+
+    .sub{
+      color: var(--muted);
+      font-size: 16px;
+      margin: 0 0 18px;
+      max-width: 62ch;
+    }
+
+    .chips{display:flex; flex-wrap:wrap; gap:10px; margin: 18px 0 0}
+    .chip{
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.05);
+      border-radius: 999px;
+      padding: 8px 10px;
+      color: var(--muted);
+      font-weight:700;
+      font-size: 13px;
+    }
+
+    .heroActions{display:flex; gap:10px; flex-wrap:wrap; margin-top: 18px}
+
+    .heroAside{
+      display:flex;
+      flex-direction:column;
+      gap:14px;
+    }
+
+    .miniCard{
+      background: rgba(17,24,38,.75);
+      border:1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: 0 14px 40px rgba(0,0,0,.28);
+    }
+
+    .miniTitle{font-weight:900; margin:0 0 6px}
+    .miniText{color:var(--muted); margin:0}
+
+    .badgeRow{display:flex; gap:10px; flex-wrap:wrap; margin-top:10px}
+    .badge{
+      font-size:12px;
+      font-weight:900;
+      padding:7px 10px;
+      border-radius: 12px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.05);
+      color: var(--text);
+    }
+
+    /* Sections */
+    section{padding: 32px 0}
+
+    .sectionTitle{
+      display:flex;
+      justify-content:space-between;
+      align-items:flex-end;
+      gap:14px;
+      margin-bottom: 16px;
+    }
+
+    .sectionTitle h2{
+      margin:0;
+      font-size: 24px;
+      letter-spacing: -.2px;
+    }
+
+    .sectionTitle p{margin:0; color:var(--muted)}
+
+    .grid3{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .card{
+      background: rgba(17,24,38,.70);
+      border:1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+
+    .card h3{margin:0 0 8px; font-size: 16px}
+    .card p{margin:0; color:var(--muted)}
+
+    .price{
+      margin-top:12px;
+      font-weight:900;
+      font-size: 18px;
+    }
+
+    .list{margin:10px 0 0; padding-left: 18px; color: var(--muted)}
+    .list li{margin: 6px 0}
+
+    .twoCol{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      align-items:stretch;
+    }
+
+    .callout{
+      background: linear-gradient(135deg, rgba(225,29,46,.20), rgba(255,255,255,.04));
+      border:1px solid rgba(225,29,46,.28);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+
+    .callout h3{margin:0 0 6px}
+    .callout p{margin:0; color: var(--muted)}
+
+    /* Gallery */
+    .gallery{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 12px;
+    }
+
+    .ph{
+      border-radius: var(--radius);
+      border:1px dashed rgba(255,255,255,.20);
+      background: rgba(255,255,255,.04);
+      min-height: 140px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color: rgba(255,255,255,.55);
+      font-weight:800;
+      text-align:center;
+      padding: 14px;
+    }
+
+    .ph.big{grid-column: span 7; min-height: 220px}
+    .ph.med{grid-column: span 5; min-height: 220px}
+    .ph.sm{grid-column: span 4; min-height: 160px}
+
+    /* Contact */
+    form{
+      display:grid;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    input, textarea, select{
+      width:100%;
+      padding: 12px 12px;
+      border-radius: 14px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.06);
+      color: var(--text);
+      outline:none;
+    }
+
+    textarea{min-height:110px; resize:vertical}
+
+    .fine{color: var(--muted); font-size: 12px; margin-top: 10px}
+
+    footer{
+      padding: 30px 0 40px;
+      border-top:1px solid var(--line);
+      color: var(--muted);
+    }
+
+    /* Mobile */
+    .menuBtn{display:none}
+    @media (max-width: 900px){
+      .heroGrid{grid-template-columns: 1fr;}
+      .grid3{grid-template-columns: 1fr;}
+      .twoCol{grid-template-columns: 1fr;}
+      .links{display:none}
+      .menuBtn{display:inline-flex}
+      .ph.big,.ph.med,.ph.sm{grid-column: span 12;}
+    }
+
+    /* Reduce motion */
+    @media (prefers-reduced-motion: reduce){
+      .btn{transition:none}
+    }
+  </style>
+
+  <!-- LocalBusiness schema (edit phone/url when you have them) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoDetailing",
+    "name": "CK Detailing",
+    "areaServed": ["Quinte West", "Trenton", "Belleville", "Brighton", "Prince Edward County"],
+    "description": "Premium mobile auto detailing. We come to you—client provides water and electricity.",
+    "url": "https://example.com"
+  }
+  </script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="nav">
+      <a class="brand" href="#top" aria-label="CK Detailing">
+        <div class="logo" aria-hidden="true"><span>CK</span></div>
+        <div>
+          <div style="font-size:14px; font-weight:900; line-height:1">CK Detailing</div>
+          <div style="font-size:12px; color:var(--muted); font-weight:700">Mobile Auto Detailing</div>
+        </div>
+      </a>
+
+      <nav class="links" aria-label="Site">
+        <a href="#services">Services</a>
+        <a href="#pricing">Packages</a>
+        <a href="#area">Service Area</a>
+        <a href="#gallery">Photos</a>
+        <a href="#book">Book</a>
+      </nav>
+
+      <div class="ctaRow">
+        <a class="btn ghost" id="callBtn" href="tel:+1-705-716-2234">Call</a>
+        <a class="btn primary" id="textBtn" href="sms:+1-705-716-2234?&body=Hi%20CK%20Detailing%2C%20I%E2%80%99d%20like%20to%20book%20a%20detail.%20My%20vehicle%20is%20a%20____.%20Location%3A%20____.%20Best%20day%2Ftime%3A%20____.">Text to Book</a>
+        <button class="btn menuBtn" id="menuBtn" type="button">Menu</button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" style="display:none; padding: 0 0 14px;">
+      <div style="display:flex; flex-wrap:wrap; gap:10px;">
+        <a class="btn" href="#services">Services</a>
+        <a class="btn" href="#pricing">Packages</a>
+        <a class="btn" href="#area">Service Area</a>
+        <a class="btn" href="#gallery">Photos</a>
+        <a class="btn" href="#contact">Book</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Hero">
+      <div class="heroGrid">
+        <div class="heroCard">
+          <div class="kicker">🚗 Mobile Detailing • Quinte West</div>
+          <h1>CK Detailing — we bring the clean to you.</h1>
+          <p class="sub">Premium <strong>mobile auto detailing</strong> for cars, trucks, and SUVs across Quinte West and surrounding areas. <strong>Client provides water + power</strong> — we handle the rest.</p>
+
+          <div class="heroActions">
+            <a class="btn primary" href="#book">Book an Appointment</a>
+            <a class="btn" href="#pricing">See Packages</a>
+            <a class="btn ghost" href="#gallery">Before/After</a>
+          </div>
+
+          <div class="chips">
+            <div class="chip">✅ Interiors</div>
+            <div class="chip">✅ Exteriors</div>
+            <div class="chip">✅ Salt & stain removal</div>
+            <div class="chip">✅ Pet hair add-on</div>
+            <div class="chip">✅ Evening/weekend spots</div>
+          </div>
+        </div>
+
+        <aside class="heroAside" aria-label="Quick info">
+          <div class="miniCard">
+            <div class="miniTitle">What we need</div>
+            <p class="miniText">Access to a water hose + a standard outdoor outlet.</p>
+            <div class="badgeRow">
+              <span class="badge">Water</span>
+              <span class="badge">Power</span>
+              <span class="badge">Driveway</span>
+            </div>
+          </div>
+
+          <div class="miniCard">
+            <div class="miniTitle">Fast booking</div>
+            <p class="miniText">Text us your vehicle type + location + preferred time.</p>
+            <div class="badgeRow">
+              <a class="btn primary" style="width:100%" href="#book">Book Now</a>
+            </div>
+            <p class="fine">Tip: add photos for a quicker quote.</p>
+          </div>
+
+          <div class="miniCard">
+            <div class="miniTitle">Serving</div>
+            <p class="miniText">Quinte West, Trenton, Belleville, Brighton, PEC + nearby.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" aria-label="Services">
+      <div class="sectionTitle">
+        <div>
+          <h2>Services</h2>
+          <p>Clean, simple, and high-quality — no gimmicks.</p>
+        </div>
+      </div>
+
+      <div class="grid3">
+        <div class="card">
+          <h3>Interior Detail</h3>
+          <p>Vacuum, wipe-down, glass, and deep cleaning where needed.</p>
+          <ul class="list">
+            <li>Floor mats + crevices</li>
+            <li>Plastics & door jambs</li>
+            <li>Light stain treatment</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Exterior Detail</h3>
+          <p>Foam wash, hand wash, wheels, and protection for a clean shine.</p>
+          <ul class="list">
+            <li>Wheel & tire clean</li>
+            <li>Safe contact wash</li>
+            <li>Spray sealant option</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Full Detail</h3>
+          <p>Best value. Interior + exterior together for a full reset.</p>
+          <ul class="list">
+            <li>Deep interior clean</li>
+            <li>Exterior wash & finish</li>
+            <li>Add-ons available</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="height:14px"></div>
+
+      <div class="twoCol">
+        <div class="callout">
+          <h3>Add-ons (popular)</h3>
+          <p>Pet hair removal, salt removal, headlight restoration, engine bay clean, and more. Ask when booking.</p>
+        </div>
+        <div class="callout">
+          <h3>Commercial / Fleet</h3>
+          <p>Regular maintenance details for work trucks and fleet vehicles. Message us for weekly/monthly pricing.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" aria-label="Pricing">
+      <div class="sectionTitle">
+        <div>
+          <h2>Packages</h2>
+          <p>Starting prices — final quote depends on size and condition.</p>
+        </div>
+        <a class="btn" href="#contact">Get exact quote</a>
+      </div>
+
+      <div class="grid3">
+        <div class="card">
+          <h3>Exterior Detail</h3>
+          <p>Quick shine-up for daily drivers.</p>
+          <div class="price">$70+</div>
+          <ul class="list">
+            <li>Foam + hand wash</li>
+            <li>Wheels + tire shine</li>
+            <li>Light protection</li>
+          </ul>
+        </div>
+
+        <div class="card" style="border-color: rgba(225,29,46,.35); box-shadow: 0 18px 55px rgba(225,29,46,.12)">
+          <h3>Full Detail (Most Booked)</h3>
+          <p>Interior + exterior reset.</p>
+          <div class="price">$180+</div>
+          <ul class="list">
+            <li>Deep interior clean</li>
+            <li>Exterior wash + finish</li>
+            <li>Great for resale</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Interior Deep Clean</h3>
+          <p>Focus on stains, salt, and heavy use.</p>
+          <div class="price">$120+</div>
+          <ul class="list">
+            <li>Vacuum + wipe-down</li>
+            <li>Carpet/seat treatment</li>
+            <li>Odor focus</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="fine">Note: You provide water + power. If that’s an issue, message us and we’ll figure out a solution.</p>
+    </section>
+
+    <!-- AREA -->
+    <section id="area" aria-label="Service Area">
+      <div class="sectionTitle">
+        <div>
+          <h2>Service Area</h2>
+          <p>Based in Quinte West — we service surrounding areas.</p>
+        </div>
+      </div>
+
+      <div class="twoCol">
+        <div class="card">
+          <h3>Primary</h3>
+          <ul class="list">
+            <li>Quinte West</li>
+            <li>Trenton</li>
+            <li>Brighton</li>
+            <li>Belleville</li>
+            <li>Prince Edward County (PEC)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Travel</h3>
+          <p style="margin:0; color:var(--muted)">We can travel further for larger jobs or multiple vehicles. Travel fees may apply.</p>
+          <div class="badgeRow" style="margin-top:12px">
+            <span class="badge">Cars</span>
+            <span class="badge">Trucks</span>
+            <span class="badge">SUVs</span>
+            <span class="badge">Fleet</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" aria-label="Gallery">
+      <div class="sectionTitle">
+        <div>
+          <h2>Before / After</h2>
+          <p>Drop your photos in here once you have them — this section is a booking machine.</p>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <div class="ph big">Add a full-width before/after collage here</div>
+        <div class="ph med">Add an interior transformation here</div>
+        <div class="ph sm">Wheel + tire before/after</div>
+        <div class="ph sm">Seat stain before/after</div>
+        <div class="ph sm">Truck interior before/after</div>
+      </div>
+
+      <p class="fine">Pro tip: 5–10 strong before/after photos will outperform almost any paid ad.</p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="book" aria-label="Booking">
+      <div class="sectionTitle">
+        <div>
+          <h2>Book Online</h2>
+          <p>Pick an available time slot — once it’s booked, it’s blocked (no double booking).</p>
+        </div>
+        <a class="btn" href="#contact">Prefer to message?</a>
+      </div>
+
+      <div class="twoCol">
+        <div class="card">
+          <h3>Live availability</h3>
+          <p style="margin:0; color:var(--muted)">Booking is powered by <strong>Google Calendar Appointment Schedules</strong>. If the embedded calendar doesn’t load on some devices, use the button below to open booking in a new tab.</p>
+          <div style="height:12px"></div>
+          <a class="btn primary" href="https://calendar.app.google/S5s1w2H6SWKbLvyh6" target="_blank" rel="noopener">Open Booking Page</a>
+          <div style="height:12px"></div>
+
+          <div style="border-radius: var(--radius); overflow:hidden; border:1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.04)">
+            <iframe
+              title="CK Detailing Booking"
+              src="https://calendar.app.google/S5s1w2H6SWKbLvyh6"
+              style="width:100%; height:640px; border:0; background:transparent"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+
+          <p class="fine">Tip: set service durations + add a 15–30 minute buffer between appointments inside Google Calendar so travel time is built in.</p>
+        </div>
+
+        <div class="card">
+          <h3>How to connect it (5 minutes)</h3>
+          <ol class="list" style="padding-left:18px">
+            <li>Open Google Calendar on desktop.</li>
+            <li>Create an <strong>Appointment schedule</strong> (set hours, duration, buffer).</li>
+            <li>Copy the booking page <strong>Embed</strong> link (or booking page link if embed isn’t available).</li>
+            <li>Paste it into this website where it says <code>PASTE_YOUR_GOOGLE_BOOKING_EMBED_LINK_HERE</code>.</li>
+            <li>Publish the site (Netlify). Done.</li>
+          </ol>
+
+          <div class="callout" style="margin-top:12px">
+            <h3>Optional: require a deposit</h3>
+            <p>Add a deposit link after booking (Square checkout link) to reduce no-shows. I can wire that in once you have your deposit link.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" aria-label="Contact">
+      <div class="sectionTitle">
+        <div>
+          <h2>Book / Get a Quote</h2>
+          <p>Fastest: text us with vehicle + location + preferred time.</p>
+        </div>
+      </div>
+
+      <div class="twoCol">
+        <div class="card">
+          <h3>Quick Contact</h3>
+          <p style="margin:0; color:var(--muted)">Replace the phone/email below with your real info.</p>
+          <div style="height:10px"></div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap">
+            <a class="btn primary" href="sms:+1-705-716-2234?&body=Hi%20CK%20Detailing%2C%20I%E2%80%99d%20like%20to%20book%20a%20detail.%20My%20vehicle%20is%20a%20____.%20Location%3A%20____.%20Best%20day%2Ftime%3A%20____.">Text to Book</a>
+            <a class="btn" href="tel:+1-705-716-2234">Call</a>
+            <a class="btn ghost" href="mailto:Christian9winter@gmail.com?subject=CK%20Detailing%20Quote%20Request&body=Hi%20CK%20Detailing%2C%0A%0AVehicle%3A%20____%0ALocation%3A%20____%0APackage%3A%20____%0APreferred%20time%3A%20____%0A%0AThanks!">Email</a>
+          </div>
+
+          <div style="height:14px"></div>
+          <div class="callout">
+            <h3>To quote accurately</h3>
+            <p>Please include: vehicle size, condition, and 2–3 photos (interior + exterior).</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Quote Form (optional)</h3>
+          <p style="margin:0; color:var(--muted)">This form is powered by <strong>Netlify Forms</strong> — submissions are saved in your Netlify dashboard when you publish this site on Netlify.</p>
+
+          <form name="ck-quote" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="ck-quote" />
+            <p style="display:none">
+              <label>Don’t fill this out: <input name="bot-field" /></label>
+            </p>
+            <input required name="name" placeholder="Your name" />
+            <input required name="phone" placeholder="Phone number" />
+            <select name="package">
+              <option value="Full Detail">Full Detail (Most Booked)</option>
+              <option value="Interior Deep Clean">Interior Deep Clean</option>
+              <option value="Exterior Detail">Exterior Detail</option>
+              <option value="Not sure">Not sure</option>
+            </select>
+            <input name="location" placeholder="City / area (e.g., Trenton)" />
+            <textarea name="details" placeholder="Vehicle type + condition + what you want done"></textarea>
+            <button class="btn primary" type="submit">Send Request</button>
+          </form>
+
+          <p class="fine">By contacting us, you agree to receive booking-related messages.</p>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div style="display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between; align-items:center">
+      <div>
+        <strong style="color:var(--text)">CK Detailing</strong>
+        <div style="margin-top:4px">Mobile Auto Detailing • Quinte West, Ontario</div>
+      </div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap">
+        <a class="btn" href="#pricing">Packages</a>
+        <a class="btn" href="#contact">Book</a>
+      </div>
+    </div>
+
+    <p class="fine">© <span id="year"></span> CK Detailing. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu toggle
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  if (menuBtn) {
+    menuBtn.addEventListener('click', () => {
+      const open = mobileMenu.style.display === 'block';
+      mobileMenu.style.display = open ? 'none' : 'block';
+      menuBtn.textContent = open ? 'Menu' : 'Close';
+    });
+  }
+
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Quote form submission: Netlify Forms collects submissions automatically when hosted on Netlify.
+  // Optional: you can create a /thanks.html page later and redirect to it after submit.
+  const form = document.querySelector('form[name="ck-quote"]');
+  if (form) {
+    form.addEventListener('submit', () => {
+      // Allow normal POST.
+    });
+  }
+    const data = new FormData(form);
+
+    const name = (data.get('name') || '').toString().trim();
+    const phone = (data.get('phone') || '').toString().trim();
+    const pkg = (data.get('package') || '').toString().trim();
+    const location = (data.get('location') || '').toString().trim();
+    const details = (data.get('details') || '').toString().trim();
+
+    const subject = encodeURIComponent('CK Detailing Quote Request');
+    const body = encodeURIComponent(
+      `Hi CK Detailing,\n\n` +
+      `Name: ${name}\n` +
+      `Phone: ${phone}\n` +
+      `Package: ${pkg}\n` +
+      `Location: ${location}\n\n` +
+      `Details:\n${details}\n\n` +
+      `Thanks!`
+    );
+
+    // CHANGE THIS EMAIL to your real email
+    window.location.href = `mailto:Christian9winter@gmail.com?subject=${subject}&body=${body}`;
+  });
+
+  // Quick edit helpers: replace placeholder tel/sms across buttons if you want
+  // (Optional) uncomment and set these once you have a phone number.
+  // const PHONE = '+1-613-555-0123';
+  // document.querySelectorAll('a[href^="tel:"]').forEach(a => a.href = `tel:${PHONE}`);
+  // document.querySelectorAll('a[href^="sms:"]').forEach(a => a.href = `sms:${PHONE}?&body=Hi%20CK%20Detailing%2C%20I%E2%80%99d%20like%20to%20book%20a%20detail.%20My%20vehicle%20is%20a%20____.%20Location%3A%20____.%20Best%20day%2Ftime%3A%20____.`);
+</script>
+</body>
+</html>
